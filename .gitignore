@@ -1,0 +1,10 @@
+.arduino/
+.build/
+.DS_Store
+/assets/hardware/
+/docs/archive/
+/BLINK_PRD.md
+/BLINK_IMPLEMENTATION_PLAN.md
+/PRE_CODE_READINESS.md
+__pycache__/
+/demo-video/
