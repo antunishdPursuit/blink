@@ -4,9 +4,9 @@ Blink is a voice assistant on the M5Stack CoreS3 that gets new skills when you
 ask. It sends the request to an AI coding agent on a Mac, which writes, checks,
 builds and signs the update. One tap on the device installs it.
 
-[![Watch the Blink demo (1 min 51 s)](docs/media/blink-demo-poster.jpg)](docs/media/blink-demo.mp4)
+<video src="https://github.com/antunishdPursuit/blink-cores3/raw/main/docs/media/blink-demo.mp4" poster="docs/media/blink-demo-poster.jpg" controls width="100%"></video>
 
-**[Watch the demo (1 min 51 s)](docs/media/blink-demo.mp4).** The outdoor scenes
+**[Watch the demo (1 min 51 s)](https://github.com/antunishdPursuit/blink-cores3/raw/main/docs/media/blink-demo.mp4).** The outdoor scenes
 are AI-generated reenactments. The step counter in the video is an example
 request; the measured 65 seconds comes from a real update that changed an
 animation.
